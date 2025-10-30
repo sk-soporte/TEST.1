@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario con Video</title>
+<style>
+  body {
+    margin: 0;
+    background-color: orange; /* Fondo naranja */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+  }
+
+  .logo-line {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 2px solid white;
+  }
+
+  .logo-line img {
+    max-height: 60px;
+  }
+
+  .form-container {
+    flex: 1;
+    width: 90%;
+    max-width: 800px;
+    margin-top: 20px;
+  }
+
+  iframe {
+    width: 100%;
+    height: 1000px; /* Ajusta la altura según el formulario */
+    border: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- Línea superior para el logo -->
+<div class="logo-line">
+  <img src="LOGO_CHICO.png" alt="Logo">
+</div>
+
+<!-- Formulario de Google incrustado -->
+<div class="form-container">
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc_tFfOa2HB71GMLxWQ1NC9Tdqt2iJSkHAX85lTv0hyGa9R9g/viewform?usp=sharing&ouid=114633988867968618287" 
+          allowfullscreen>
+  </iframe>
+</div>
+
+</body>
+</html>
